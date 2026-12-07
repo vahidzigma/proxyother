@@ -1,14 +1,115 @@
+
 {
   "outbounds": [
     {
       "type": "shadowsocksr",
-      "tag": "SSR-Test",
+      "tag": "nsde3",
+      "server": "nsde3.irundns.net",
+      "server_port": 5000,
+      "method": "chacha20",
+      "password": "Jh+287UBAd@+",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_simple"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsfr2",
+      "server": "nsfr2.irundns.net",
+      "server_port": 5000,
+      "method": "chacha20",
+      "password": "+TUR807PN++",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_simple"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsus5",
+      "server": "nsus5.irundns.net",
+      "server_port": 5000,
+      "method": "chacha20",
+      "password": "BVga$@jah+",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_simple"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsus6",
+      "server": "nsus6.irundns.net",
+      "server_port": 5000,
+      "method": "salsa20",
+      "password": "+asd6a5s5df+",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_post"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsde",
+      "server": "nsde.irundns.net",
+      "server_port": 5000,
+      "method": "salsa20",
+      "password": "Jh+287UBAd@+",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_post"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsuk",
+      "server": "nsuk.irundns.net",
+      "server_port": 2082,
+      "method": "salsa20",
+      "password": "$$Turb0+$$",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_simple"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "sstr",
+      "server": "sstr.irundns.net",
+      "server_port": 5000,
+      "method": "salsa20",
+      "password": "+asd6a5s5df+",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_simple"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsus4",
+      "server": "nsus4.irundns.net",
+      "server_port": 5000,
+      "method": "chacha20",
+      "password": "+asd6a5s5df+",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_simple"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "ssca",
+      "server": "ssca.irundns.net",
+      "server_port": 443,
+      "method": "aes-128-cfb",
+      "password": "$$Turb0VPN$$",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_post"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsus",
       "server": "nsus.irundns.net",
       "server_port": 5000,
       "method": "chacha20",
-      "password": "$$Turb0++VPN$$",
+      "password": "$$Turb0++VPN($",
       "protocol": "auth_aes128_md5",
       "obfs": "http_simple"
+    },
+    {
+      "type": "shadowsocksr",
+      "tag": "nsde4",
+      "server": "nsde4.irundns.net",
+      "server_port": 5000,
+      "method": "salsa20",
+      "password": "+asd6a5s5df+",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_post"
     }
   ]
 }

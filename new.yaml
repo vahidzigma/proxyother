@@ -1,329 +1,4 @@
 proxies:
-  - name: "New-SS-01"
-    type: "ss"
-    server: "sv-ca1a.miranhost.com"
-    port: 4680
-    cipher: "2022-blake3-aes-256-gcm"
-    password: "dhgkcmBP+v0Xxi6F5INo/PwV25HfxtABppLdCCFKmkA=:Wx13YmrfGVLYe/2HKRwkK0+e2Hxwu766iUqn45lY6hw="
-  - name: "New-SS-02"
-    type: "ss"
-    server: "sv-de6.miranhost.com"
-    port: 4680
-    cipher: "2022-blake3-aes-256-gcm"
-    password: "eDvZEevyS57TiUH54aCnU6aXFIjF+YOzxgJzjzxajuw=:Wx13YmrfGVLYe/2HKRwkK0+e2Hxwu766iUqn45lY6hw="
-  - name: "New-SS-03"
-    type: "ss"
-    server: "sv-uk5a.miranhost.com"
-    port: 4680
-    cipher: "2022-blake3-aes-256-gcm"
-    password: "VQQrd0kSAvoUh0QXRIfAdyQU0UFnDMcETV5qFzk13lM=:Wx13YmrfGVLYe/2HKRwkK0+e2Hxwu766iUqn45lY6hw="
-  - name: "New-SSR-01"
-    type: "ssr"
-    server: "sv-fr1a.miranhost.com"
-    port: 2095
-    cipher: "chacha20-ietf"
-    password: "3752FUfsUSRQydC2uFLmThGt2zySQRIb9zq6dqs7DAA"
-    protocol: "auth_chain_a"
-    obfs: "tls1.2_ticket_auth"
-    protocol-param: "322199:MgeOFqgVOC_hFnWmTEtTFbZTGMV-YvhI9ONBhx6S3ZI"
-  - name: "New-SSR-02"
-    type: "ssr"
-    server: "sv-fr3.miranhost.com"
-    port: 2095
-    cipher: "chacha20-ietf"
-    password: "SCf9zFYfjiq108pdSyyJSTqPGADCghA-rPbgGzNSXGY"
-    protocol: "auth_chain_a"
-    obfs: "tls1.2_ticket_auth"
-    protocol-param: "322199:MgeOFqgVOC_hFnWmTEtTFbZTGMV-YvhI9ONBhx6S3ZI"
-  - name: "New-SSR-03"
-    type: "ssr"
-    server: "cl-de2.miranhost.com"
-    port: 2095
-    cipher: "chacha20-ietf"
-    password: "7SG35yi6af6BIJAvohn-Ahz1gc1HwFVef2LrO9rIynU"
-    protocol: "auth_chain_a"
-    obfs: "tls1.2_ticket_auth"
-    protocol-param: "322199:MgeOFqgVOC_hFnWmTEtTFbZTGMV-YvhI9ONBhx6S3ZI"
-  - name: "New-VLESS-01"
-    type: "vless"
-    server: "a57i9.miranhost.com"
-    port: 2053
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    tls: true
-    servername: "a57i9.miranhost.com"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts: {"headers":{"Host":"a57i9.miranhost.com"},"path":"/cdn/segment/txozb7"}
-  - name: "New-VLESS-02"
-    type: "vless"
-    server: "gcore.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    tls: true
-    servername: "gcore.com"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts: {"headers":{"Host":"voq2g.miranhost.com"},"path":"/cdn/segment/xcc75x"}
-  - name: "New-VLESS-03"
-    type: "vless"
-    server: "k3r8p.miranhost.com"
-    port: 2053
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-  - name: "New-VLESS-04"
-    type: "vless"
-    server: "k3r8p.miranhost.com"
-    port: 2053
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    tls: true
-    servername: "k3r8p.miranhost.com"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts: {"headers":{"Host":"k3r8p.miranhost.com"},"path":"/ws/live/9e95b9"}
-  - name: "New-VLESS-05"
-    type: "vless"
-    server: "static.198-131-143-37.clients.tavrikobuild.ir"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "static.198-131-143-37.clients.tavrikobuild.ir"
-    client-fingerprint: "chrome"
-    alpn: ["http/1.1"]
-  - name: "New-VLESS-06"
-    type: "vless"
-    server: "static.80-100-150-167.clients.tavrikobuild.ir"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "static.80-100-150-167.clients.tavrikobuild.ir"
-    client-fingerprint: "chrome"
-    alpn: ["http/1.1"]
-  - name: "New-VLESS-07"
-    type: "vless"
-    server: "sv-ae3.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"1EeQYuA6XDpvaoxej8pc6uZAY_jhurnQP-E0sWRuOzc","short-id":"de42d38f3c395b0e"}
-  - name: "New-VLESS-08"
-    type: "vless"
-    server: "sv-al1.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-  - name: "New-VLESS-09"
-    type: "vless"
-    server: "sv-al1.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"qWvCqi_Tj2jBnRyO-Zvrv2O5_sk-hiKxKJIV6hyZpEw","short-id":"d74739cced854eac"}
-  - name: "New-VLESS-10"
-    type: "vless"
-    server: "sv-ca1a.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"3SgxJOtElSS69LI68UwEYB5mUP8Yto3ZAeNcQuf6zy0","short-id":"4ca9fb73c7aff165"}
-  - name: "New-VLESS-11"
-    type: "vless"
-    server: "sv-cz1.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"OmQCV3LcSEBD96oWllaVYlQl8rxSsqExTNMRgjk2GWs","short-id":"d53241e2fd3e9a0e"}
-  - name: "New-VLESS-12"
-    type: "vless"
-    server: "sv-de1a.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"LM9e5IteIYa4YktVuUpL5fhjX1Vxzy7zCax5pk8efzA","short-id":"127339fc82bae1f6"}
-  - name: "New-VLESS-13"
-    type: "vless"
-    server: "sv-de2.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"8fcuOeWnhQW_Yv_nJqJS8XcmIocaY-1KMtw1POfdTnQ","short-id":"1495533c4717fc21"}
-  - name: "New-VLESS-14"
-    type: "vless"
-    server: "sv-de7.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"RBlGMPXva1jSrErPsUDUrlJQk2vrnqzP8XCsK7WFRz0","short-id":"95f27989917fe962"}
-  - name: "New-VLESS-15"
-    type: "vless"
-    server: "sv-es1.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"GQaGnYcQAAoMtFPOgyIutFMKlzAO_zy9c42za2NPckM","short-id":"d12740dfca4847a3"}
-  - name: "New-VLESS-16"
-    type: "vless"
-    server: "sv-fr2.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"0jolgptjjXxVsUgMPN_mcoyHET2uHQ7onbAMZ7uCc2w","short-id":"8d0a77a398415b0e"}
-  - name: "New-VLESS-17"
-    type: "vless"
-    server: "sv-in4.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-  - name: "New-VLESS-18"
-    type: "vless"
-    server: "sv-in4.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"sWa5LoOMOvzMX6tv3Vmc6vAh1M4X6wsmAJYZwgV-bl4","short-id":"0af3b92b8ec018fd"}
-  - name: "New-VLESS-19"
-    type: "vless"
-    server: "sv-mx1.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"1swY2MGNNQgyrDa7SX9aBawg9vJvnFSphG0DoAe_-jw","short-id":"bde663cfe20afded"}
-  - name: "New-VLESS-20"
-    type: "vless"
-    server: "sv-nld3.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"doKurFDVGogP_dThxWKnav9p67vLGeEhWNxJoFlZgVE","short-id":"9d7c87c12236376f"}
-  - name: "New-VLESS-21"
-    type: "vless"
-    server: "sv-sa1.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"xFhxRvZQvmW3eorpxBAjA_ZiNzDgVVeFpQqW6LgXh18","short-id":"7ec2d7dd485457d8"}
-  - name: "New-VLESS-22"
-    type: "vless"
-    server: "sv-ua1.miranhost.com"
-    port: 8443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"7tYTIGc8pE8oKGr2yJl88rbBzwSyVxVh50oJ1WOAKmM","short-id":"e88bb37c14e30b6c"}
-  - name: "New-VLESS-23"
-    type: "vless"
-    server: "sv-uk4a.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-  - name: "New-VLESS-24"
-    type: "vless"
-    server: "sv-uk4a.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"1eyOsnlWJeOBhFJpzM2ZSpn-MhtbybszcCggUvjZVSY","short-id":"0974980f810eb140"}
-  - name: "New-VLESS-25"
-    type: "vless"
-    server: "sv-uk5a.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"YCcFDuI4b3lryoGZ4RnbRADAjncDhlvBprQDPZmy9T0","short-id":"470c6f42c3c8a5b2"}
-  - name: "New-VLESS-26"
-    type: "vless"
-    server: "sv-uk6.miranhost.com"
-    port: 2095
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"kroq-8HGkodMEr8_R9IA6-jZn6n5tFwinytABD1FoV8","short-id":"398aed7dbff1532d"}
-  - name: "New-VLESS-27"
-    type: "vless"
-    server: "sv-uk7.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-  - name: "New-VLESS-28"
-    type: "vless"
-    server: "sv-uk7.miranhost.com"
-    port: 443
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"pJsuYwnKH1_bTfilN80p0-VDmd-dqsMT26owNbqBwiQ","short-id":"8d6ae122fa081add"}
-  - name: "New-VLESS-29"
-    type: "vless"
-    server: "w62dz.miranhost.com"
-    port: 2053
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-  - name: "New-VLESS-30"
-    type: "vless"
-    server: "w62dz.miranhost.com"
-    port: 2053
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    tls: true
-    servername: "w62dz.miranhost.com"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts: {"headers":{"Host":"w62dz.miranhost.com"},"path":"/ws/live/d0a679"}
-  - name: "New-VLESS-31"
-    type: "vless"
-    server: "x6hjv.copperpetalstudio.online"
-    port: 2053
-    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
-    tls: true
-    servername: "x6hjv.copperpetalstudio.online"
-    client-fingerprint: "chrome"
-    network: "ws"
-    ws-opts: {"headers":{"Host":"x6hjv.copperpetalstudio.online"},"path":"/cdn/segment/jm2yal"}
   - name: "New-HYSTERIA2-01"
     type: "hysteria2"
     server: "sv-ca1a.miranhost.com"
@@ -446,7 +121,25 @@ proxies:
     ports: "20000-50000"
     up: "50 Mbps"
     down: "100 Mbps"
-  - name: "New-SSR-04"
+  - name: "New-SS-01"
+    type: "ss"
+    server: "sv-ca1a.miranhost.com"
+    port: 4680
+    cipher: "2022-blake3-aes-256-gcm"
+    password: "dhgkcmBP+v0Xxi6F5INo/PwV25HfxtABppLdCCFKmkA=:Wx13YmrfGVLYe/2HKRwkK0+e2Hxwu766iUqn45lY6hw="
+  - name: "New-SS-02"
+    type: "ss"
+    server: "sv-de6.miranhost.com"
+    port: 4680
+    cipher: "2022-blake3-aes-256-gcm"
+    password: "eDvZEevyS57TiUH54aCnU6aXFIjF+YOzxgJzjzxajuw=:Wx13YmrfGVLYe/2HKRwkK0+e2Hxwu766iUqn45lY6hw="
+  - name: "New-SS-03"
+    type: "ss"
+    server: "sv-uk5a.miranhost.com"
+    port: 4680
+    cipher: "2022-blake3-aes-256-gcm"
+    password: "VQQrd0kSAvoUh0QXRIfAdyQU0UFnDMcETV5qFzk13lM=:Wx13YmrfGVLYe/2HKRwkK0+e2Hxwu766iUqn45lY6hw="
+  - name: "New-SSR-01"
     type: "ssr"
     server: "sv-uk7.miranhost.com"
     port: 2095
@@ -455,128 +148,7 @@ proxies:
     protocol: "auth_chain_a"
     obfs: "tls1.2_ticket_auth"
     protocol-param: "322199:MgeOFqgVOC_hFnWmTEtTFbZTGMV-YvhI9ONBhx6S3ZI"
-  - name: "New-HYSTERIA2-13"
-    type: "hysteria2"
-    server: "sv-de2a.miranhost.com"
-    port: 2408
-    password: "C6N5lb5aIf9rp5GjBZJacFVdy5D3-FC4lzT9TzQYiIU"
-    sni: "sv-de2a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "DEpIdhccItN5avIjbTL3nCX3sAYrwlMe8I9h1S7QjxE="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-14"
-    type: "hysteria2"
-    server: "sv-fr1a.miranhost.com"
-    port: 2408
-    password: "C6N5lb5aIf9rp5GjBZJacFVdy5D3-FC4lzT9TzQYiIU"
-    sni: "sv-fr1a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "Oj4FM7zHgHop44ERV4bTTcsEg5SAxyKLs7q0TFdEUJA="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-15"
-    type: "hysteria2"
-    server: "sv-uk5a.miranhost.com"
-    port: 2408
-    password: "C6N5lb5aIf9rp5GjBZJacFVdy5D3-FC4lzT9TzQYiIU"
-    sni: "sv-uk5a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "UuV/3f4HLY9r4mA1Od6LTW9Ich7tSgnIoC2P2YlR3fQ="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-16"
-    type: "hysteria2"
-    server: "sv-ca1a.miranhost.com"
-    port: 2408
-    password: "_oMlfdKn_HT6d6fq4DKo2nbYp4v8q8VRDSgqBrrkav0"
-    sni: "sv-ca1a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "1uZsX5dQ3mPpEtDJKI7l0MlU4aGxA0vrKm6y0uC8pio="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-17"
-    type: "hysteria2"
-    server: "sv-de1a.miranhost.com"
-    port: 2408
-    password: "_oMlfdKn_HT6d6fq4DKo2nbYp4v8q8VRDSgqBrrkav0"
-    sni: "sv-de1a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "b/GeE17sg+aIvI+Lk3OYGzg4G7OZTwgboGQxEyaB3s0="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-18"
-    type: "hysteria2"
-    server: "sv-de7.miranhost.com"
-    port: 2408
-    password: "_oMlfdKn_HT6d6fq4DKo2nbYp4v8q8VRDSgqBrrkav0"
-    sni: "sv-de7.miranhost.com"
-    obfs: "salamander"
-    obfs-password: "Q0Dox4IRwlNeQNGLuJMMybTYStQh7kwuWaPO5R/jvto="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-19"
-    type: "hysteria2"
-    server: "sv-fi1.miranhost.com"
-    port: 2408
-    password: "_oMlfdKn_HT6d6fq4DKo2nbYp4v8q8VRDSgqBrrkav0"
-    sni: "sv-fi1.miranhost.com"
-    obfs: "salamander"
-    obfs-password: "SUyGs9ahiUamXCfaVQRjOTkMTBRnOSXasdv13H8JWaY="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-20"
-    type: "hysteria2"
-    server: "sv-fr2a.miranhost.com"
-    port: 2408
-    password: "_oMlfdKn_HT6d6fq4DKo2nbYp4v8q8VRDSgqBrrkav0"
-    sni: "sv-fr2a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "zNOJkn4aHqG+iHhcGk2qArAcVa3/D6Gvx4ma3AT0r1s="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-21"
-    type: "hysteria2"
-    server: "sv-uk4a.miranhost.com"
-    port: 2408
-    password: "_oMlfdKn_HT6d6fq4DKo2nbYp4v8q8VRDSgqBrrkav0"
-    sni: "sv-uk4a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "QNux7Gq6/GoC1M3y5F3eg+5pHUWhDCq7YL7cZlX+w5Y="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-22"
-    type: "hysteria2"
-    server: "sv-uk6.miranhost.com"
-    port: 2408
-    password: "_oMlfdKn_HT6d6fq4DKo2nbYp4v8q8VRDSgqBrrkav0"
-    sni: "sv-uk6.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "GvvU0OKH95XrW/w0tUDt28frS4D/QK+3tw8dotO98ZA="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-HYSTERIA2-23"
-    type: "hysteria2"
-    server: "sv-ru1a.miranhost.com"
-    port: 2408
-    password: "C6N5lb5aIf9rp5GjBZJacFVdy5D3-FC4lzT9TzQYiIU"
-    sni: "sv-ru1a.cdnturbo.net"
-    obfs: "salamander"
-    obfs-password: "DMyndq5JHd3FimB5Gx+702QwoJCAllnGvKeOa4qLzvg="
-    ports: "20000-50000"
-    up: "50 Mbps"
-    down: "100 Mbps"
-  - name: "New-SSR-05"
+  - name: "New-SSR-02"
     type: "ssr"
     server: "sv-fr1a.miranhost.com"
     port: 2095
@@ -584,8 +156,8 @@ proxies:
     password: "3752FUfsUSRQydC2uFLmThGt2zySQRIb9zq6dqs7DAA"
     protocol: "auth_chain_a"
     obfs: "tls1.2_ticket_auth"
-    protocol-param: "322199:ssQCGFmFOnWaeUpjgVOhYDJvTUcCAGy0VnZHUpO7OGY"
-  - name: "New-SSR-06"
+    protocol-param: "322199:MgeOFqgVOC_hFnWmTEtTFbZTGMV-YvhI9ONBhx6S3ZI"
+  - name: "New-SSR-03"
     type: "ssr"
     server: "sv-fr3.miranhost.com"
     port: 2095
@@ -593,17 +165,8 @@ proxies:
     password: "SCf9zFYfjiq108pdSyyJSTqPGADCghA-rPbgGzNSXGY"
     protocol: "auth_chain_a"
     obfs: "tls1.2_ticket_auth"
-    protocol-param: "322199:ssQCGFmFOnWaeUpjgVOhYDJvTUcCAGy0VnZHUpO7OGY"
-  - name: "New-SSR-07"
-    type: "ssr"
-    server: "cl-uk1.miranhost.com"
-    port: 2095
-    cipher: "chacha20-ietf"
-    password: "JlsOtGZTiNbM9C5LpoNtlbAIZZhom-Ywu9rm2RtywNY"
-    protocol: "auth_chain_a"
-    obfs: "tls1.2_ticket_auth"
-    protocol-param: "322199:ssQCGFmFOnWaeUpjgVOhYDJvTUcCAGy0VnZHUpO7OGY"
-  - name: "New-SSR-08"
+    protocol-param: "322199:MgeOFqgVOC_hFnWmTEtTFbZTGMV-YvhI9ONBhx6S3ZI"
+  - name: "New-SSR-04"
     type: "ssr"
     server: "cl-de2.miranhost.com"
     port: 2095
@@ -611,78 +174,262 @@ proxies:
     password: "7SG35yi6af6BIJAvohn-Ahz1gc1HwFVef2LrO9rIynU"
     protocol: "auth_chain_a"
     obfs: "tls1.2_ticket_auth"
-    protocol-param: "322199:ssQCGFmFOnWaeUpjgVOhYDJvTUcCAGy0VnZHUpO7OGY"
+    protocol-param: "322199:MgeOFqgVOC_hFnWmTEtTFbZTGMV-YvhI9ONBhx6S3ZI"
+  - name: "New-VLESS-01"
+    type: "vless"
+    server: "a57i9.miranhost.com"
+    port: 2053
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-02"
+    type: "vless"
+    server: "gcore.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    tls: true
+    servername: "gcore.com"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"voq2g.miranhost.com"},"path":"/cdn/segment/xcc75x"}
+  - name: "New-VLESS-03"
+    type: "vless"
+    server: "h7r9q.copperferndesign.ir"
+    port: 2053
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    tls: true
+    servername: "h7r9q.copperferndesign.ir"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"h7r9q.copperferndesign.ir"},"path":"/ws/live/d0a679"}
+  - name: "New-VLESS-04"
+    type: "vless"
+    server: "k3r8p.miranhost.com"
+    port: 2053
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-05"
+    type: "vless"
+    server: "lepf2.velmorastudio.ir"
+    port: 2053
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    tls: true
+    servername: "lepf2.velmorastudio.ir"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"lepf2.velmorastudio.ir"},"path":"/cdn/segment/jm2yal"}
+  - name: "New-VLESS-06"
+    type: "vless"
+    server: "m3nfa.copperferndesign.ir"
+    port: 2053
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    tls: true
+    servername: "m3nfa.copperferndesign.ir"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"m3nfa.copperferndesign.ir"},"path":"/ws/live/9e95b9"}
+  - name: "New-VLESS-07"
+    type: "vless"
+    server: "static.198-131-143-37.clients.tavrikobuild.ir"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "static.198-131-143-37.clients.tavrikobuild.ir"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+  - name: "New-VLESS-08"
+    type: "vless"
+    server: "sv-ae3.miranhost.com"
+    port: 8443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"1EeQYuA6XDpvaoxej8pc6uZAY_jhurnQP-E0sWRuOzc","short-id":"de42d38f3c395b0e"}
+  - name: "New-VLESS-09"
+    type: "vless"
+    server: "sv-al1.miranhost.com"
+    port: 8443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-10"
+    type: "vless"
+    server: "sv-ca1a.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"3SgxJOtElSS69LI68UwEYB5mUP8Yto3ZAeNcQuf6zy0","short-id":"4ca9fb73c7aff165"}
+  - name: "New-VLESS-11"
+    type: "vless"
+    server: "sv-de1a.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-12"
+    type: "vless"
+    server: "sv-de1a.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"LM9e5IteIYa4YktVuUpL5fhjX1Vxzy7zCax5pk8efzA","short-id":"127339fc82bae1f6"}
+  - name: "New-VLESS-13"
+    type: "vless"
+    server: "sv-de2.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"8fcuOeWnhQW_Yv_nJqJS8XcmIocaY-1KMtw1POfdTnQ","short-id":"1495533c4717fc21"}
+  - name: "New-VLESS-14"
+    type: "vless"
+    server: "sv-de7.miranhost.com"
+    port: 8443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-15"
+    type: "vless"
+    server: "sv-de7.miranhost.com"
+    port: 8443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"RBlGMPXva1jSrErPsUDUrlJQk2vrnqzP8XCsK7WFRz0","short-id":"95f27989917fe962"}
+  - name: "New-VLESS-16"
+    type: "vless"
+    server: "sv-es1.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-17"
+    type: "vless"
+    server: "sv-es1.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"GQaGnYcQAAoMtFPOgyIutFMKlzAO_zy9c42za2NPckM","short-id":"d12740dfca4847a3"}
+  - name: "New-VLESS-18"
+    type: "vless"
+    server: "sv-fr2.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"0jolgptjjXxVsUgMPN_mcoyHET2uHQ7onbAMZ7uCc2w","short-id":"8d0a77a398415b0e"}
+  - name: "New-VLESS-19"
+    type: "vless"
+    server: "sv-in4.miranhost.com"
+    port: 8443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-20"
+    type: "vless"
+    server: "sv-mx1.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"1swY2MGNNQgyrDa7SX9aBawg9vJvnFSphG0DoAe_-jw","short-id":"bde663cfe20afded"}
+  - name: "New-VLESS-21"
+    type: "vless"
+    server: "sv-nld3.miranhost.com"
+    port: 8443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"doKurFDVGogP_dThxWKnav9p67vLGeEhWNxJoFlZgVE","short-id":"9d7c87c12236376f"}
+  - name: "New-VLESS-22"
+    type: "vless"
+    server: "sv-uk4a.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-23"
+    type: "vless"
+    server: "sv-uk4a.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"1eyOsnlWJeOBhFJpzM2ZSpn-MhtbybszcCggUvjZVSY","short-id":"0974980f810eb140"}
+  - name: "New-VLESS-24"
+    type: "vless"
+    server: "sv-uk5a.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"YCcFDuI4b3lryoGZ4RnbRADAjncDhlvBprQDPZmy9T0","short-id":"470c6f42c3c8a5b2"}
+  - name: "New-VLESS-25"
+    type: "vless"
+    server: "sv-uk6.miranhost.com"
+    port: 2095
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "s0.awsstatic.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"kroq-8HGkodMEr8_R9IA6-jZn6n5tFwinytABD1FoV8","short-id":"398aed7dbff1532d"}
+  - name: "New-VLESS-26"
+    type: "vless"
+    server: "sv-uk7.miranhost.com"
+    port: 443
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-27"
+    type: "vless"
+    server: "vantc.tavrikobuild.ir"
+    port: 2053
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+    tls: true
+    servername: "vantc.tavrikobuild.ir"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"vantc.tavrikobuild.ir"},"path":"/cdn/segment/txozb7"}
+  - name: "New-VLESS-28"
+    type: "vless"
+    server: "w62dz.miranhost.com"
+    port: 2053
+    uuid: "ccc0e557-30a1-4769-881c-b80dbe5d5c29"
+  - name: "New-VLESS-29"
+    type: "vless"
+    server: "msitr.easytome.net"
+    port: 443
+    uuid: "2651adf7-d973-4b57-8a13-bead75715dcd"
+    network: "http"
+    http-opts: {"path":["/"]}
+  - name: "New-VLESS-30"
+    type: "vless"
+    server: "msius2.easytome.net"
+    port: 443
+    uuid: "99d30688-537a-4d67-a287-dc514a344ad7"
+    network: "http"
+    http-opts: {"path":["/"]}
+  - name: "New-VLESS-31"
+    type: "vless"
+    server: "msifi.easytome.net"
+    port: 443
+    uuid: "2fb08673-0b3f-4abb-a691-dc346f6ab017"
   - name: "New-VLESS-32"
     type: "vless"
-    server: "sv-stealth2.miranhost.com"
+    server: "msiuki.easytome.net"
     port: 443
-    uuid: "888a48f3-1f65-447f-8e88-2deb33932df2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"B0uRLL3LbWwi3qF3L_tTJG5N_3LCGTFbxR_0ce5weWE","short-id":"c8ef2758cd7c09ca"}
-  - name: "New-VLESS-33"
-    type: "vless"
-    server: "sv-stealth3.miranhost.com"
-    port: 443
-    uuid: "888a48f3-1f65-447f-8e88-2deb33932df2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"X4Dv2IWxrPtAXlQAF5jbEn0nDwlRS7CP5fuN_bonwjo","short-id":"22c09683030efd3b"}
-  - name: "New-VLESS-34"
-    type: "vless"
-    server: "sv-stealth3b.miranhost.com"
-    port: 8443
-    uuid: "888a48f3-1f65-447f-8e88-2deb33932df2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"9HiKiE1MFQ9j9kJ_0rwmzn62aKR4G6U29NNjHG0cjks","short-id":"1c893c3559fbc724"}
-  - name: "New-VLESS-35"
-    type: "vless"
-    server: "sv-stealth5.miranhost.com"
-    port: 443
-    uuid: "888a48f3-1f65-447f-8e88-2deb33932df2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"Pf6YXCE-h5HkeJqDVj6H3io1dfCj8KzYXK7zF49Y0go","short-id":"8d1c3a3873fb0588"}
-  - name: "New-VLESS-36"
-    type: "vless"
-    server: "sv-stealth6.miranhost.com"
-    port: 2053
-    uuid: "888a48f3-1f65-447f-8e88-2deb33932df2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"CQlFUrrfOaioFqGMwsFq1nqeSM25gunDXZdr7NpwEFg","short-id":"fc1d4d8e513ded67"}
-  - name: "New-VLESS-37"
-    type: "vless"
-    server: "sv-ru1.miranhost.com"
-    port: 443
-    uuid: "888a48f3-1f65-447f-8e88-2deb33932df2"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "s0.awsstatic.com"
-    client-fingerprint: "chrome"
-    reality-opts: {"public-key":"l8_76pedDTiJ8PhQ6ZBrRNEvMsF6dcbvjLfTYFZcu2I","short-id":"8366fd7cd7fdb2cd"}
-  - name: "New-SSR-09"
-    type: "ssr"
-    server: "nsde4.irundns.net"
-    port: 5000
-    cipher: "salsa20"
-    password: "+asd6a5s5df+"
-    protocol: "auth_aes128_md5"
-    obfs: "http_post"
-    protocol-param: ""
-    obfs-param: ""
-  - name: "New-SSR-10"
+    uuid: "71189216-ac08-4fda-9e68-e8a4f578214e"
+  - name: "New-SSR-05"
     type: "ssr"
     server: "nsus.irundns.net"
     port: 5000
@@ -692,27 +439,17 @@ proxies:
     obfs: "http_simple"
     protocol-param: ""
     obfs-param: ""
-  - name: "New-SSR-11"
+  - name: "New-SSR-06"
     type: "ssr"
-    server: "nsus4.irundns.net"
+    server: "nsde4.irundns.net"
     port: 5000
-    cipher: "chacha20"
+    cipher: "salsa20"
     password: "+asd6a5s5df+"
     protocol: "auth_aes128_md5"
-    obfs: "http_simple"
+    obfs: "http_post"
     protocol-param: ""
     obfs-param: ""
-  - name: "New-SSR-12"
-    type: "ssr"
-    server: "nsus5.irundns.net"
-    port: 5000
-    cipher: "chacha20"
-    password: "BVga$@jah+"
-    protocol: "auth_aes128_md5"
-    obfs: "http_simple"
-    protocol-param: ""
-    obfs-param: ""
-  - name: "New-SSR-13"
+  - name: "New-SSR-07"
     type: "ssr"
     server: "nsuk.irundns.net"
     port: 2082
@@ -722,7 +459,7 @@ proxies:
     obfs: "http_simple"
     protocol-param: ""
     obfs-param: ""
-  - name: "New-SSR-14"
+  - name: "New-SSR-08"
     type: "ssr"
     server: "nsfr2.irundns.net"
     port: 5000
@@ -732,7 +469,7 @@ proxies:
     obfs: "http_simple"
     protocol-param: ""
     obfs-param: ""
-  - name: "New-SSR-15"
+  - name: "New-SSR-09"
     type: "ssr"
     server: "nsde.irundns.net"
     port: 5000
@@ -742,7 +479,7 @@ proxies:
     obfs: "http_post"
     protocol-param: ""
     obfs-param: ""
-  - name: "New-SSR-16"
+  - name: "New-SSR-10"
     type: "ssr"
     server: "ssca.irundns.net"
     port: 443
@@ -752,7 +489,7 @@ proxies:
     obfs: "http_post"
     protocol-param: ""
     obfs-param: ""
-  - name: "New-SSR-17"
+  - name: "New-SSR-11"
     type: "ssr"
     server: "sstr.irundns.net"
     port: 5000
@@ -762,7 +499,27 @@ proxies:
     obfs: "http_post"
     protocol-param: ""
     obfs-param: ""
-  - name: "New-SSR-18"
+  - name: "New-SSR-12"
+    type: "ssr"
+    server: "nsus4.irundns.net"
+    port: 5000
+    cipher: "chacha20"
+    password: "+asd6a5s5df+"
+    protocol: "auth_aes128_md5"
+    obfs: "http_simple"
+    protocol-param: ""
+    obfs-param: ""
+  - name: "New-SSR-13"
+    type: "ssr"
+    server: "nsus5.irundns.net"
+    port: 5000
+    cipher: "chacha20"
+    password: "BVga$@jah+"
+    protocol: "auth_aes128_md5"
+    obfs: "http_simple"
+    protocol-param: ""
+    obfs-param: ""
+  - name: "New-SSR-14"
     type: "ssr"
     server: "nsus6.irundns.net"
     port: 5000
@@ -772,57 +529,269 @@ proxies:
     obfs: "http_post"
     protocol-param: ""
     obfs-param: ""
+  - name: "New-VLESS-34"
+    type: "vless"
+    server: "79.127.42.168"
+    port: 8081
+    uuid: "15d4bae4-36ef-4b21-84cf-ae0f0f328409"
+    network: "http"
+    http-opts: {"headers":{"Host":["fast.com"]},"path":["/"]}
+  - name: "New-VLESS-35"
+    type: "vless"
+    server: "msitr.easytome.net"
+    port: 13655
+    uuid: "b6f6ec26-4bdf-41ab-9cae-01795b696fff"
+  - name: "New-VLESS-36"
+    type: "vless"
+    server: "msius2.easytome.net"
+    port: 17078
+    uuid: "cd6b55e2-1c03-4b48-97ab-ba32005dd25e"
+  - name: "New-VLESS-37"
+    type: "vless"
+    server: "msifi.easytome.net"
+    port: 443
+    uuid: "2fb08673-0b3f-4abb-a691-dc346f6ab017"
   - name: "New-VLESS-38"
     type: "vless"
-    server: "iran.ir.cdnturbo.net"
-    port: 2082
-    uuid: "0f15583c-f085-451a-8ae5-1338a5a73def"
-    packet-encoding: "xudp"
-    network: "ws"
-    ws-opts: {"headers":{"Host":"sv-us.irundns.net"},"path":"/?ed=2052"}
+    server: "msiuki.easytome.net"
+    port: 443
+    uuid: "71189216-ac08-4fda-9e68-e8a4f578214e"
   - name: "New-VLESS-39"
     type: "vless"
-    server: "iran.ir.cdnturbo.net"
-    port: 2082
-    uuid: "de905c09-bfe7-4105-8aa3-c0ef8541f1f8"
-    packet-encoding: "xudp"
-    network: "ws"
-    ws-opts: {"headers":{"Host":"sv-po.irundns.net"},"path":"/?ed=2052"}
+    server: "79.127.82.101"
+    port: 80
+    uuid: "d3b50586-1898-4e28-a997-447ea975981e"
+  - name: "New-SSR-15"
+    type: "ssr"
+    server: "nsde3.irundns.net"
+    port: 5000
+    cipher: "chacha20"
+    password: "Jh+287UBAd@+"
+    protocol: "auth_aes128_md5"
+    obfs: "http_simple"
+    protocol-param: ""
+    obfs-param: ""
+  - name: "New-SSR-16"
+    type: "ssr"
+    server: "sstr.irundns.net"
+    port: 5000
+    cipher: "salsa20"
+    password: "+asd6a5s5df+"
+    protocol: "auth_aes128_md5"
+    obfs: "http_simple"
+    protocol-param: ""
+    obfs-param: ""
   - name: "New-VLESS-40"
+    type: "vless"
+    server: "79.127.82.101"
+    port: 80
+    uuid: "d3b50586-1898-4e28-a997-447ea975981e"
+  - name: "New-VLESS-41"
+    type: "vless"
+    server: "ns-uk.iran.ir.irundns.net"
+    port: 443
+    uuid: "A89A890C-997D-F8D1-B88F-9E216D2A79AF"
+    tls: true
+    servername: "ajax.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts: {"public-key":"X4xXoUjeFzVftGbGCwBA_oPU4vZ0i2MQx6pz6NZFYnA","short-id":"a9987a"}
+  - name: "New-VLESS-42"
+    type: "vless"
+    server: "msifi.easytome.net"
+    port: 443
+    uuid: "47495C12-E88B-36B7-EC2B-A6EEA89D7046"
+  - name: "New-VLESS-43"
+    type: "vless"
+    server: "msitr.easytome.net"
+    port: 443
+    uuid: "E1368516-22E2-D14A-E050-92DDB840210B"
+    network: "http"
+    http-opts: {}
+  - name: "New-VLESS-44"
+    type: "vless"
+    server: "msiuki.easytome.net"
+    port: 443
+    uuid: "49DA083F-2296-EFE5-B636-ECD3347CF881"
+  - name: "New-VLESS-45"
+    type: "vless"
+    server: "msiusi.easytome.net"
+    port: 443
+    uuid: "82F32E10-5FC8-0F8B-2767-41CDFB43775A"
+    network: "http"
+    http-opts: {}
+  - name: "New-VLESS-46"
+    type: "vless"
+    server: "ns-po.iran.ir.irundns.net"
+    port: 443
+    uuid: "E0D6584B-6312-50A1-B645-F524FFC2A499"
+    tls: true
+    servername: "ajax.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts: {"public-key":"GGBHBCT0RMLsZipCmIbnwq7-RbIw-txIa83lXVoOp1A","short-id":"7156d491fa"}
+  - name: "New-VLESS-47"
+    type: "vless"
+    server: "ns-us.iran.ir.irundns.net"
+    port: 443
+    uuid: "F7246E4D-1958-BB23-7405-DB9B60A9DB7A"
+    tls: true
+    servername: "ajax.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts: {"public-key":"GGBHBCT0RMLsZipCmIbnwq7-RbIw-txIa83lXVoOp1A","short-id":"7156d491fa"}
+  - name: "New-VLESS-48"
+    type: "vless"
+    server: "msius2.easytome.net"
+    port: 443
+    uuid: "99d30688-537a-4d67-a287-dc514a344ad7"
+    network: "http"
+    http-opts: {}
+  - name: "New-VLESS-49"
+    type: "vless"
+    server: "msiuae.easytome.net"
+    port: 443
+    uuid: "01bff5ba-d26a-4a1b-aec7-329d5de61d35"
+    network: "http"
+    http-opts: {}
+  - name: "New-VLESS-50"
+    type: "vless"
+    server: "msiuki.easytome.net"
+    port: 443
+    uuid: "71189216-ac08-4fda-9e68-e8a4f578214e"
+  - name: "New-VLESS-51"
+    type: "vless"
+    server: "msifi.easytome.net"
+    port: 443
+    uuid: "2fb08673-0b3f-4abb-a691-dc346f6ab017"
+  - name: "New-VLESS-52"
+    type: "vless"
+    server: "msitr.easytome.net"
+    port: 443
+    uuid: "2651adf7-d973-4b57-8a13-bead75715dcd"
+    network: "http"
+    http-opts: {}
+  - name: "New-VLESS-53"
     type: "vless"
     server: "iran.ir.cdnturbo.net"
     port: 2082
     uuid: "892357a9-a438-4fcb-94d1-876b61573219"
-    packet-encoding: "xudp"
     network: "ws"
     ws-opts: {"headers":{"Host":"master.irundns.net"},"path":"/?ed=2052"}
-  - name: "New-VLESS-41"
+  - name: "New-VLESS-54"
+    type: "vless"
+    server: "iran.ir.cdnturbo.net"
+    port: 2082
+    uuid: "0f15583c-f085-451a-8ae5-1338a5a73def"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"sv-us.irundns.net"},"path":"/?ed=2052"}
+  - name: "New-VLESS-55"
+    type: "vless"
+    server: "iran.ir.cdnturbo.net"
+    port: 2082
+    uuid: "de905c09-bfe7-4105-8aa3-c0ef8541f1f8"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"sv-po.irundns.net"},"path":"/?ed=2052"}
+  - name: "New-VLESS-56"
     type: "vless"
     server: "188.114.98.0"
     port: 2082
     uuid: "109b0121-7a15-4d53-92ad-20345e0fd626"
-    packet-encoding: "xudp"
     network: "ws"
     ws-opts: {"headers":{"Host":"sv-uk.irundns.net"},"path":"/?ed=2052"}
-  - name: "New-VMESS-01"
-    type: "vmess"
-    server: "mspo.easytome.net"
-    port: 80
-    uuid: "13ac8bab-3610-41da-bf55-6236910f447b"
-    alterId: 0
-    cipher: "auto"
-    global-padding: true
-    authenticated-length: false
+  - name: "New-VLESS-57"
+    type: "vless"
+    server: "79.127.42.168"
+    port: 8081
+    uuid: "15d4bae4-36ef-4b21-84cf-ae0f0f328409"
     network: "http"
-    http-opts: {"headers":{"Host":["fast.com"]},"path":["/"]}
-  - name: "New-VMESS-02"
-    type: "vmess"
-    server: "msnl1.easytome.net"
-    port: 80
-    uuid: "13ac8bab-3610-41da-bf55-6236910f447b"
-    alterId: 0
-    cipher: "auto"
-    global-padding: true
-    authenticated-length: false
+    http-opts: {"headers":{"Host":["fast.com"]}}
+  - name: "New-VLESS-58"
+    type: "vless"
+    server: "msitr.easytome.net"
+    port: 8081
+    uuid: "57a929fe-f2ba-41e9-b925-6b6cd9f52ad2"
+  - name: "New-VLESS-62"
+    type: "vless"
+    server: "79.127.42.168"
+    port: 8081
+    uuid: "15d4bae4-36ef-4b21-84cf-ae0f0f328409"
+  - name: "New-VLESS-64"
+    type: "vless"
+    server: "msitr.easytome.net"
+    port: 13655
+    uuid: "b6f6ec26-4bdf-41ab-9cae-01795b696fff"
+  - name: "New-VLESS-65"
+    type: "vless"
+    server: "msius2.easytome.net"
+    port: 17078
+    uuid: "cd6b55e2-1c03-4b48-97ab-ba32005dd25e"
+  - name: "New-VLESS-66"
+    type: "vless"
+    server: "188.114.98.0"
+    port: 2082
+    uuid: "109b0121-7a15-4d53-92ad-20345e0fd626"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"sv-uk.irundns.net"},"path":"/?ed=2052"}
+  - name: "New-VLESS-67"
+    type: "vless"
+    server: "iran.ir.cdnturbo.net"
+    port: 2082
+    uuid: "de905c09-bfe7-4105-8aa3-c0ef8541f1f8"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"sv-po.irundns.net"},"path":"/?ed=2052"}
+  - name: "New-VLESS-68"
+    type: "vless"
+    server: "iran.ir.cdnturbo.net"
+    port: 2082
+    uuid: "0f15583c-f085-451a-8ae5-1338a5a73def"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"sv-us.irundns.net"},"path":"/?ed=2052"}
+  - name: "New-VLESS-69"
+    type: "vless"
+    server: "iran.ir.cdnturbo.net"
+    port: 2082
+    uuid: "892357a9-a438-4fcb-94d1-876b61573219"
+    network: "ws"
+    ws-opts: {"headers":{"Host":"master.irundns.net"},"path":"/?ed=2052"}
+  - name: "New-VLESS-70"
+    type: "vless"
+    server: "msiuae.easytome.net"
+    port: 443
+    uuid: "01bff5ba-d26a-4a1b-aec7-329d5de61d35"
     network: "http"
-    http-opts: {"headers":{"Host":["fast.com"]},"path":["/"]}
+    http-opts: {"path":["/"]}
+x-unconverted-links:
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zbmwxLmVhc3l0b21lLm5ldCIsInBvcnQiOjgwLCJpZCI6IjEzYWM4YmFiLTM2MTAtNDFkYS1iZjU1LTYyMzY5MTBmNDQ3YiIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoibm9uZSIsInBhdGgiOiIvIiwiaG9zdCI6ImZhc3QuY29tIiwicHMiOiJOZXctVk1FU1MtMDEifQ=="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zaXVzMi5lYXN5dG9tZS5uZXQiLCJwb3J0Ijo4MDgwLCJpZCI6IjA4NzExYzBiLThmOTEtNGNmOS04YjNmLTlhMGJlYWRhZmQzMiIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsInRscyI6Im5vbmUiLCJwYXRoIjoiLyIsInBzIjoiTmV3LVZNRVNTLTAyIn0="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zcG8uZWFzeXRvbWUubmV0IiwicG9ydCI6ODAsImlkIjoiMTNhYzhiYWItMzYxMC00MWRhLWJmNTUtNjIzNjkxMGY0NDdiIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoibm9uZSIsInBhdGgiOiIvIiwiaG9zdCI6ImZhc3QuY29tIiwicHMiOiJOZXctVk1FU1MtMDMifQ=="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zaXVraS5lYXN5dG9tZS5uZXQiLCJwb3J0Ijo4MCwiaWQiOiJjYjNkZjRiNy0wZjdiLTQ0MzctYTQyZC1iNTI1ZDI2ZDc5ZTMiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiJOZXctVk1FU1MtMDQifQ=="
+  - "vless://YXV0bzo5ZGIwNDRlNi00Mzg5LTQ5MDctODllNy05YmY3ZDgyYzQzZDZAczEuZmFzdHNuYXAuaW5mbzoxMzE1Mg?remarks=Vless-TLS%20-%20Cloned-hamedd\u0026tls=1\u0026peer=s1.fastsnap.info\u0026alpn=h3,h2,http/1.1#New-VLESS-33"
+  - "vmess://eyJhZGQiOiJtc2l1a2kuZWFzeXRvbWUubmV0IiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6ImNiM2RmNGI3LTBmN2ItNDQzNy1hNDJkLWI1MjVkMjZkNzllMyIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiODAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInBzIjoiTmV3LVZNRVNTLTA1In0="
+  - "vmess://eyJhZGQiOiJtc3BvLmVhc3l0b21lLm5ldCIsImFpZCI6IjAiLCJob3N0IjoiZmFzdC5jb20iLCJpZCI6IjEzYWM4YmFiLTM2MTAtNDFkYS1iZjU1LTYyMzY5MTBmNDQ3YiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjgwIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJodHRwIiwidiI6IjIiLCJwcyI6Ik5ldy1WTUVTUy0wNiJ9"
+  - "vmess://eyJhZGQiOiJtc2l1czIuZWFzeXRvbWUubmV0IiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6IjJiZTEzZGZiLTA4MmItNGJiMS1iZjdjLWNmNjVjYTA3ODNhNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMzgxNjkiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInBzIjoiTmV3LVZNRVNTLTA3In0="
+  - "vmess://eyJhZGQiOiJtc25sMS5lYXN5dG9tZS5uZXQiLCJhaWQiOiIwIiwiaG9zdCI6ImZhc3QuY29tIiwiaWQiOiIxM2FjOGJhYi0zNjEwLTQxZGEtYmY1NS02MjM2OTEwZjQ0N2IiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiI4MCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIiwicHMiOiJOZXctVk1FU1MtMDgifQ=="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zbmwxLmVhc3l0b21lLm5ldCIsInBvcnQiOiI4MCIsImlkIjoiMTNhYzhiYWItMzYxMC00MWRhLWJmNTUtNjIzNjkxMGY0NDdiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsImhvc3QiOiJmYXN0LmNvbSIsInBhdGgiOiIvIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwicHMiOiJOZXctVk1FU1MtMDkifQ=="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zbmwxLmVhc3l0b21lLm5ldCIsInBvcnQiOiI4MCIsImlkIjoiMTNhYzhiYWItMzYxMC00MWRhLWJmNTUtNjIzNjkxMGY0NDdiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwicHMiOiJOZXctVk1FU1MtMTAifQ=="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6IjIzLjk1LjczLjk3IiwicG9ydCI6IjgwIiwiaWQiOiIxM2FjOGJhYi0zNjEwLTQxZGEtYmY1NS02MjM2OTEwZjQ0N2IiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwiaG9zdCI6ImZhc3QuY29tIiwicGF0aCI6Ii8iLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJwcyI6Ik5ldy1WTUVTUy0xMSJ9"
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zaXVraS5lYXN5dG9tZS5uZXQiLCJwb3J0IjoiODAiLCJpZCI6ImNiM2RmNGI3LTBmN2ItNDQzNy1hNDJkLWI1MjVkMjZkNzllMyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInBzIjoiTmV3LVZNRVNTLTEyIn0="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zcG8uZWFzeXRvbWUubmV0IiwicG9ydCI6IjgwIiwiaWQiOiIxM2FjOGJhYi0zNjEwLTQxZGEtYmY1NS02MjM2OTEwZjQ0N2IiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwiaG9zdCI6ImZhc3QuY29tIiwicGF0aCI6Ii8iLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJwcyI6Ik5ldy1WTUVTUy0xMyJ9"
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zaXVzMi5lYXN5dG9tZS5uZXQiLCJwb3J0IjoiODA4MCIsImlkIjoiMDg3MTFjMGItOGY5MS00Y2Y5LThiM2YtOWEwYmVhZGFmZDMyIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsImhvc3QiOiIiLCJwYXRoIjoiLyIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInBzIjoiTmV3LVZNRVNTLTE0In0="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zaXVhZS5lYXN5dG9tZS5uZXQiLCJwb3J0IjoiODA4MCIsImlkIjoiZTQ0YWM4MzQtZGQ5OC00MjFiLTg0NjEtZWI4MTk1ZjZkODQxIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsImhvc3QiOiIiLCJwYXRoIjoiLyIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInBzIjoiTmV3LVZNRVNTLTE1In0="
+  - "vless://57a929fe-f2ba-41e9-b925-6b6cd9f52ad2@msitr.easytome.net:8081?encryption=none\u0026security=none\u0026type=http\u0026path=%2F#New-VLESS-59"
+  - "vless://175a815e-41ac-41ee-b25d-2bfcd9953f79@79.127.42.172:8081?encryption=none\u0026security=tls\u0026sni=msifr.easytome.net\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=tcp\u0026headerType=none#New-VLESS-60"
+  - "vless://175a815e-41ac-41ee-b25d-2bfcd9953f79@79.127.42.172:8081?encryption=none\u0026security=tls\u0026sni=msifr.easytome.net\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=http\u0026path=%2F#New-VLESS-61"
+  - "vless://15d4bae4-36ef-4b21-84cf-ae0f0f328409@79.127.42.168:8081?encryption=none\u0026security=none\u0026type=http\u0026path=%2F#New-VLESS-63"
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zaXVzMi5lYXN5dG9tZS5uZXQiLCJwb3J0IjoiMzgxNjkiLCJpZCI6IjJiZTEzZGZiLTA4MmItNGJiMS1iZjdjLWNmNjVjYTA3ODNhNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInBzIjoiTmV3LVZNRVNTLTE2In0="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6IjIzLjk1LjczLjk3IiwicG9ydCI6ODAsImlkIjoiMTNhYzhiYWItMzYxMC00MWRhLWJmNTUtNjIzNjkxMGY0NDdiIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoibm9uZSIsInBhdGgiOiIvIiwiaG9zdCI6ImZhc3QuY29tIiwicHMiOiJOZXctVk1FU1MtMTcifQ=="
+  - "vmess://eyJ2IjoiMiIsImFkZCI6Im1zaXVhZS5lYXN5dG9tZS5uZXQiLCJwb3J0Ijo4MDgwLCJpZCI6ImU0NGFjODM0LWRkOTgtNDIxYi04NDYxLWViODE5NWY2ZDg0MSIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsInRscyI6Im5vbmUiLCJwYXRoIjoiLyIsInBzIjoiTmV3LVZNRVNTLTE4In0="
+  - "ssr://bnN1cy5pcnVuZG5zLm5ldDo1MDAwOmF1dGhfYWVzMTI4X21kNTpjaGFjaGEyMDpodHRwX3NpbXBsZTpKQ1JVZFhKaU1Dc3JWbEJPSkNRLz9vYmZzcGFyYW09JnByb3RvcGFyYW09Jmdyb3VwPSZ1ZHBwb3J0PTAmdW90PTAmcmVtYXJrcz1UbVYzTFZOVFVpMHhOdw"
+  - "ssr://bnNkZTQuaXJ1bmRucy5uZXQ6NTAwMDphdXRoX2FlczEyOF9tZDU6c2Fsc2EyMDpodHRwX3Bvc3Q6SzJGelpEWmhOWE0xWkdZci8_b2Jmc3BhcmFtPSZwcm90b3BhcmFtPSZncm91cD0mdWRwcG9ydD0wJnVvdD0wJnJlbWFya3M9VG1WM0xWTlRVaTB4T0E"
+  - "ssr://bnN1ay5pcnVuZG5zLm5ldDoyMDgyOmF1dGhfYWVzMTI4X21kNTpzYWxzYTIwOmh0dHBfc2ltcGxlOkpDUlVkWEppTUNza0pBLz9vYmZzcGFyYW09JnByb3RvcGFyYW09Jmdyb3VwPSZ1ZHBwb3J0PTAmdW90PTAmcmVtYXJrcz1UbVYzTFZOVFVpMHhPUQ"
+  - "ssr://bnNmcjIuaXJ1bmRucy5uZXQ6NTAwMDphdXRoX2FlczEyOF9tZDU6Y2hhY2hhMjA6aHR0cF9zaW1wbGU6SzFSVlVqZ3dOMUJPS3lzLz9vYmZzcGFyYW09JnByb3RvcGFyYW09Jmdyb3VwPSZ1ZHBwb3J0PTAmdW90PTAmcmVtYXJrcz1UbVYzTFZOVFVpMHlNQQ"
+  - "ssr://bnNkZS5pcnVuZG5zLm5ldDo1MDAwOmF1dGhfYWVzMTI4X21kNTpzYWxzYTIwOmh0dHBfcG9zdDpTbWdyTWpnM1ZVSkJaRUFyLz9vYmZzcGFyYW09JnByb3RvcGFyYW09Jmdyb3VwPSZ1ZHBwb3J0PTAmdW90PTAmcmVtYXJrcz1UbVYzTFZOVFVpMHlNUQ"
+  - "ssr://c3NjYS5pcnVuZG5zLm5ldDo0NDM6YXV0aF9hZXMxMjhfbWQ1OmFlcy0xMjgtY2ZiOmh0dHBfcG9zdDpKQ1JVZFhKaU1GWlFUaVFrLz9vYmZzcGFyYW09JnByb3RvcGFyYW09Jmdyb3VwPSZ1ZHBwb3J0PTAmdW90PTAmcmVtYXJrcz1UbVYzTFZOVFVpMHlNZw"
+  - "ssr://c3N0ci5pcnVuZG5zLm5ldDo1MDAwOmF1dGhfYWVzMTI4X21kNTpzYWxzYTIwOmh0dHBfcG9zdDpLMkZ6WkRaaE5YTTFaR1lyLz9vYmZzcGFyYW09JnByb3RvcGFyYW09Jmdyb3VwPSZ1ZHBwb3J0PTAmdW90PTAmcmVtYXJrcz1UbVYzTFZOVFVpMHlNdw"
+  - "ssr://bnN1czQuaXJ1bmRucy5uZXQ6NTAwMDphdXRoX2FlczEyOF9tZDU6Y2hhY2hhMjA6aHR0cF9zaW1wbGU6SzJGelpEWmhOWE0xWkdZci8_b2Jmc3BhcmFtPSZwcm90b3BhcmFtPSZncm91cD0mdWRwcG9ydD0wJnVvdD0wJnJlbWFya3M9VG1WM0xWTlRVaTB5TkE"
+  - "ssr://bnN1czUuaXJ1bmRucy5uZXQ6NTAwMDphdXRoX2FlczEyOF9tZDU6Y2hhY2hhMjA6aHR0cF9zaW1wbGU6UWxabllTUkFhbUZvS3cvP29iZnNwYXJhbT0mcHJvdG9wYXJhbT0mZ3JvdXA9JnVkcHBvcnQ9MCZ1b3Q9MCZyZW1hcmtzPVRtVjNMVk5UVWkweU5R"
+  - "ssr://bnN1czYuaXJ1bmRucy5uZXQ6NTAwMDphdXRoX2FlczEyOF9tZDU6c2Fsc2EyMDpodHRwX3Bvc3Q6SzJGelpEWmhOWE0xWkdZci8_b2Jmc3BhcmFtPSZwcm90b3BhcmFtPSZncm91cD0mdWRwcG9ydD0wJnVvdD0wJnJlbWFya3M9VG1WM0xWTlRVaTB5Tmc"
+  - "turbo vlees vmess"
+  - "turbo ssr"
+  - "turbu v2ray"

@@ -1,0 +1,14 @@
+{
+  "outbounds": [
+    {
+      "type": "shadowsocksr",
+      "tag": "SSR-Test",
+      "server": "nsus.irundns.net",
+      "server_port": 5000,
+      "method": "chacha20",
+      "password": "$$Turb0++VPN$$",
+      "protocol": "auth_aes128_md5",
+      "obfs": "http_simple"
+    }
+  ]
+}
